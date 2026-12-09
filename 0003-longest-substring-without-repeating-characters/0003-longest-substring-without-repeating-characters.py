@@ -8,8 +8,7 @@ class Solution:
                 chars.remove(s[left])
                 left+=1
             chars.add(s[i])
-            current_len = i-left+1
-            max_len = max(max_len,current_len)
+            max_len = max(max_len,len(chars))
         return(max_len)
 
             

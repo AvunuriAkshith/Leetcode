@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AvunuriAkshith/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/AvunuriAkshith/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/AvunuriAkshith/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/AvunuriAkshith/Leetcode/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/AvunuriAkshith/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AvunuriAkshith/Leetcode/tree/master/0136-single-number) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AvunuriAkshith/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/AvunuriAkshith/Leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/AvunuriAkshith/Leetcode/tree/master/0268-missing-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AvunuriAkshith/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -526,5 +528,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AvunuriAkshith/Leetcode/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AvunuriAkshith/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 <!---LeetCode Topics End-->

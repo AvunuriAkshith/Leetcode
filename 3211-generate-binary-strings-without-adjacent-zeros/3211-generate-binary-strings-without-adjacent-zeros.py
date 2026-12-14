@@ -3,10 +3,10 @@ class Solution:
         li = []
         def generate(n,s=""):
             if len(s) == n:
-                if "00" not in s:
-                    li.append(s)
+                li.append(s)
                 return
-            generate(n,s+"0")
+            if s=="" or s[-1]!='0':
+                generate(n,s+"0")
             generate(n,s+"1")
         generate(n)
         return li

@@ -414,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/AvunuriAkshith/Leetcode/tree/master/0872-leaf-similar-trees) |
+| [0938-range-sum-of-bst](https://github.com/AvunuriAkshith/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0965-univalued-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/AvunuriAkshith/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/AvunuriAkshith/Leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0695-max-area-of-island](https://github.com/AvunuriAkshith/Leetcode/tree/master/0695-max-area-of-island) |
 | [0872-leaf-similar-trees](https://github.com/AvunuriAkshith/Leetcode/tree/master/0872-leaf-similar-trees) |
+| [0938-range-sum-of-bst](https://github.com/AvunuriAkshith/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/AvunuriAkshith/Leetcode/tree/master/0872-leaf-similar-trees) |
+| [0938-range-sum-of-bst](https://github.com/AvunuriAkshith/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0965-univalued-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/AvunuriAkshith/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Search Tree
@@ -476,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/AvunuriAkshith/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/AvunuriAkshith/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Enumeration
 |  |
 | ------- |

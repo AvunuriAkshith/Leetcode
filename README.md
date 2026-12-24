@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/AvunuriAkshith/Leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/AvunuriAkshith/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/AvunuriAkshith/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AvunuriAkshith/Leetcode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/AvunuriAkshith/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/AvunuriAkshith/Leetcode/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/AvunuriAkshith/Leetcode/tree/master/0509-fibonacci-number) |
@@ -680,4 +681,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AvunuriAkshith/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AvunuriAkshith/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
